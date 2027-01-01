@@ -21,7 +21,7 @@
 return array(
     'author'      => 'Cambell Prince',
     'email'       => 'cambell.prince@gmail.com',
-    'version'     => '0.7.2',
+    'version'     => '0.7.3',
     'require_api' => '1.5.1',
     'date'        => '2027-01-01',
     'name'        => 'SGW_PhpVersion',
